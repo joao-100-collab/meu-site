@@ -1,0 +1,158 @@
+/* ===== BASE ===== */
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Fade inicial */
+.fade { opacity: 0; animation: fadeIn 1.3s forwards; }
+@keyframes fadeIn { to { opacity: 1; } }
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #1a73e8;
+    padding: 15px 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    opacity: 0.7;
+}
+
+.hamburguer {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ===== MOBILE MENU ===== */
+@media(max-width: 780px) {
+    .menu {
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background: #1a73e8;
+        flex-direction: column;
+        width: 200px;
+        padding: 20px;
+        display: none;
+    }
+    .hamburguer {
+        display: block;
+    }
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #1a73e8, #003f9e);
+    color: white;
+}
+
+header button {
+    background: white;
+    color: #1a73e8;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Animação pulsar */
+.pulse { 
+    animation: pulsar 2s infinite;
+}
+
+@keyframes pulsar {
+    50% { transform: scale(1.08); }
+}
+
+/* ===== SEÇÕES ===== */
+.sobre, .servicos {
+    padding: 60px 25px;
+    text-align: center;
+}
+
+/* ===== SCROLL ANIMATION ===== */
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 420px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* ===== WHATSAPP ===== */
+.whatsapp {
+    background: #25d366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    transform: scale(1.05);
+}
+
+/* ===== BOTÃO FLUTUANTE ===== */
+.float-wpp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    font-size: 28px;
+    padding: 16px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+    animation: pulsar 2s infinite;
+}
+
+/* DIGITAÇÃO */
+.digitando {
+    font-size: 32px;
+    font-weight: bold;
+    min-height: 40px;
+}
